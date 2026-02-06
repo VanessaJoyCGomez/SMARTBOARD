@@ -1,0 +1,219 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* Fullscreen landing page */
+body, html {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* Main background */
+.landing {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url('background.jpg') center/cover no-repeat;
+  background-color: #c20000; /* deep bright red backup */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.error-message {
+   padding: 12px; 
+   background: #f8d7da;
+   border-radius: 6px;
+   font-size: 16px;
+   color: #a42834;
+   text-align: center;
+   margin-bottom: 20px;
+}
+
+.form-box {
+    display: none;
+}
+
+.form-box.active {
+    display: block;
+}
+/* Centered content */
+.content {
+  text-align: center;
+  color: white;
+}
+
+
+/* Logo */
+.logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+
+/* Title text */
+h1 {
+  font-size: 4rem;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+}
+
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.btn {
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+
+.login {
+  background-color: white;
+  color: #c20000;
+}
+
+
+.signup {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+
+.btn:hover {
+  transform: scale(1.1);
+  background-color: #ff3333;
+  color: white;
+}
+
+/* Auth Pages (login/signup) */
+.auth-page {
+  background-color: #c20000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.auth-container {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  width: 300px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+
+.auth-container h2 {
+  margin-bottom: 20px;
+}
+
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+.auth-container input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+
+.auth-container button {
+  background-color: white;
+  color: #c20000;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+
+.auth-container button:hover {
+  background-color: #ff3333;
+  color: white;
+}
+
+
+.auth-container a {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Homepage background */
+.home-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fde2e4; /* soft pink */
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Centered box */
+.box {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Welcome text */
+.box h1 {
+  margin-bottom: 15px;
+  color: #c20000;
+}
+
+.box h1 span {
+  color: #ff4d6d;
+}
+
+/* Paragraph */
+.box p {
+  margin-bottom: 25px;
+  color: #555;
+}
+
+/* Logout button */
+.box button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 25px;
+  background-color: #ff4d6d;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.box button:hover {
+  background-color: #c20000;
+}
